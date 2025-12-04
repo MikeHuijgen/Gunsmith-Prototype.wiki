@@ -1,1 +1,1 @@
-Welcome to the Gunsmith-Prototype wiki!
+[Pipeline](https://github.com/MikeHuijgen/Gunsmith-Prototype/wiki/Pipeline)
